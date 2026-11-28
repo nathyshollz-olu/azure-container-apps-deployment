@@ -21,7 +21,7 @@ The objective of this project was to deploy the Pitchigh frontend application us
 | Environment | Development | N/A |
 | Resource Group | rg-pitchigh-frontend | East US 2 |
 | Container Apps Environment | cae-pitchigh | West US 2 |
-| Container App | ca-pitchigh| West US 2 |
+| Container App | ca-pitchigh-frontend | West US 2 |
 | Container Registry | Docker Hub | N/A |
 | Ingress | External | N/A |
 | Target Port | 4173 | N/A |
