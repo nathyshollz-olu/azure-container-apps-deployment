@@ -18,7 +18,7 @@ The objective of this project was to deploy the Pitchigh frontend application us
 
 | Component | Configuration |
 | Environment | Development |
-| Azure Region | East US 2 |
+| Azure Region | West US 2  |
 | Resource Group | rg-pitchigh-frontend |
 | Container Apps Environment | cae-pitchigh |
 | Container App | ca-pitchigh |
