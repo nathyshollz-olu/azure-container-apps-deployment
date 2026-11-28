@@ -16,15 +16,15 @@ The objective of this project was to deploy the Pitchigh frontend application us
 
 ## Deployment Configuration
 
-| Component | Configuration |
-| Environment | Development |
-| Azure Region | West US 2  |
-| Resource Group | rg-pitchigh-frontend |
-| Container Apps Environment | cae-pitchigh |
-| Container App | ca-pitchigh |
-| Container Registry | Docker Hub |
-| Ingress | External |
-| Target Port | 4173 |
+| Component | Configuration | Region |
+|---|---|---|
+| Environment | Development | N/A |
+| Resource Group | rg-pitchigh-frontend | East US 2 |
+| Container Apps Environment | cae-pitchigh | West US 2 |
+| Container App | ca-pitchigh| West US 2 |
+| Container Registry | Docker Hub | N/A |
+| Ingress | External | N/A |
+| Target Port | 4173 | N/A |
 
 ## Deployment Steps
 
